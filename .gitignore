@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+.idea/
+CLAUDE.md
+# Environment
+.env
+
+# SQLite database
+*.db
+
+# Local vector store (Chroma)
+chroma_store/
+
+# OS
+.DS_Store
